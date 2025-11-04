@@ -1,0 +1,5 @@
+seed: 42
+dataset: cifar100
+noise:
+  type: symmetric
+  rate: 0.5
